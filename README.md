@@ -11,7 +11,6 @@ Task	Topic
 6	ps, renice, kill, pgrep, nice values
 7	Answers to all 30 concept-check questions
 Section 9	Self-assessment table (to be filled in by the student)
-
 Running the scheduling script
 Requires Python 3 only. No extra packages.
 
