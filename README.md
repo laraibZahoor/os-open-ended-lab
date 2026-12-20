@@ -13,7 +13,6 @@ Task	Topic
 Section 9	Self-assessment table (to be filled in by the student)
 
 Running the scheduling script
-
 Requires Python 3 only. No extra packages.
 
 python3 sched.py A        # Practice Set A
